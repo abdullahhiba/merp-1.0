@@ -4,36 +4,39 @@
 
 Say **"Hey Merp"** and it does things on your PC: opens apps and games, finds files, answers questions, sets reminders and more.
 
-# ⬇️ [Download Merp](https://github.com/abdullahhiba/merp-1.0/raw/main/MERP.ZIP)
+# ⬇️ [Click here to download Merp](https://github.com/abdullahhiba/merp-1.0/raw/main/MERP.ZIP)
 
-The download is about 800 MB. Use the link above, not the green **Code** button, which may not include the real file.
+*Free, for Windows 10 and 11 (64-bit). About 800 MB.*
+
+## How to install it
+
+### 1. Download
+Click the big link above. Your browser saves **MERP.ZIP**, usually in your **Downloads** folder. Wait until it's finished.
+
+### 2. Extract
+Right-click **MERP.ZIP**, choose **Extract All**, then click **Extract**.
+
+### 3. Install
+Open **MerpInstaller1.0** in the folder that appears, and follow the steps.
+
+> **Does Windows show a blue warning?** That's because Merp isn't signed by a known company. If you downloaded it from this page, click **More info**, then **Run anyway**.
+
+### 4. Get your free key
+Open Merp and click **Get a free key**. Create a key on Google's page, copy it, paste it into Merp and click **Save key**. Not sure how? Click **Watch how** in Merp for a short video.
+
+### 5. Done! 🎉
+Type to Merp, or turn on **Merp Pro** in Settings and say **"Hey Merp"**.
+
+## Something not working?
+
+- **The file is tiny or won't open:** use the big download link above, not the green **Code** button.
+- **The download doesn't start:** this page may have reached its download limit for the month. Try again later.
+- **Merp asks you to wait:** Google's free plan has a limit. Wait a little and try again.
+- **"Hey Merp" does nothing:** check that **Merp Pro** is on and the right microphone is chosen in Settings.
+
+You need an internet connection, about 2.5 GB of free space while installing (1 GB after you delete the download), and a microphone if you want to talk to Merp. Your key is saved encrypted on your PC. Keep it to yourself.
 
 ---
-
-## What you need
-
-- Windows 10 or 11, 64-bit
-- About 1 GB of free space once it's installed
-- An internet connection
-- A free Gemini key from Google (Merp shows you how to get one)
-- A microphone, if you want to talk to it
-
-## How to install
-
-1. Download **MERP.ZIP**, right-click it and choose **Extract All**.
-2. Open **MerpInstaller1.0** in the new folder.
-3. Windows may warn you about an unknown publisher, because Merp isn't signed. If you downloaded it from this page, click **More info**, then **Run anyway**.
-4. Follow the steps, then open Merp.
-
-## Get your free key
-
-Merp asks for a Gemini key the first time you open it.
-
-1. Click **Get a free key**. Google's page opens. **Watch how** plays a short video that shows the steps.
-2. Create a key and copy it.
-3. Paste it into Merp and click **Save key**.
-
-The key is saved encrypted on your PC. Keep it to yourself. Google's free plan has a limit, so Merp may ask you to wait if you use it a lot.
 
 ## How to use it
 
