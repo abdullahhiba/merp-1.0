@@ -4,20 +4,20 @@
 
 Say **"Hey Merp"** and it does things on your PC: opens apps and games, finds files, answers questions, sets reminders and more.
 
-# ⬇️ [Click here to download Merp](https://github.com/abdullahhiba/Merp/releases/latest/download/MERP.ZIP)
+# ⬇️ [Click here to download Merp](https://github.com/abdullahhiba/Merp/releases/latest/download/Merp.1.2.zip)
 
 *Free, for Windows 10 and 11 (64-bit). About 800 MB.*
 
 ## How to install it
 
 ### 1. Download
-Click the big link above. Your browser saves **MERP.ZIP**, usually in your **Downloads** folder. Wait until it's finished.
+Click the big link above. Your browser saves **Merp.1.2**, usually in your **Downloads** folder. Wait until it's finished.
 
 ### 2. Extract
-Right-click **MERP.ZIP**, choose **Extract All**, then click **Extract**.
+Right-click **Merp.1.2**, choose **Extract All**, then click **Extract**.
 
 ### 3. Install
-Open **MerpInstaller1.2** in the folder that appears, and follow the steps.
+Open **Merp 1.2** in the folder that appears, and follow the steps.
 
 > **Does Windows show a blue warning?** That's because Merp isn't signed by a known company. If you downloaded it from this page, click **More info**, then **Run anyway**.
 
