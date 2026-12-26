@@ -4,7 +4,7 @@
 
 Say **"Hey Merp"** and it does things on your PC: opens apps and games, finds files, answers questions, sets reminders and more.
 
-# ⬇️ [Click here to download Merp](https://github.com/abdullahhiba/merp-1.0/releases/latest/download/MERP.ZIP)
+# ⬇️ [Click here to download Merp](https://github.com/abdullahhiba/Merp/releases/latest/download/MERP.ZIP)
 
 *Free, for Windows 10 and 11 (64-bit). About 800 MB.*
 
